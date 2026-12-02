@@ -15,7 +15,7 @@
 	overflow-x: hidden;
 	// border: 3px solid yellow;
 	height: 500px;
-	width: 100vw;
+	width: 100%;
 	position: relative;
 }
 .navigation-btns {
@@ -126,8 +126,9 @@
 		position: absolute;
 		top: 0;
 		left: 10px;
+		left: 0px;
 		right: 10px;
-
+		right: 0px;
 		height: 100%;
 		background: rgba(247, 238, 218, 0.3);
 	}
@@ -177,6 +178,11 @@
 	// overflow: hidden;
 }
 
+.outer-wrapper {
+	// border: 3px solid orange;
+	overflow: hidden;
+}
+
 .carousel-wrapper {
 	overflow: auto;
 	position: relative;
@@ -190,6 +196,9 @@
 .carousel {
 	height: 80%;
 	width: 100vw;
+	padding-bottom: 60px;
+	position: relative;
+	margin: 0 auto;
 }
 .carousel__slides,
 .carousel__slide {
@@ -224,10 +233,7 @@
 }
 
 /* Styling nav dots */
-.carousel {
-	padding-bottom: 60px;
-	position: relative;
-}
+
 .carousel__navdots {
 	bottom: 0;
 	column-gap: 16px;
@@ -260,10 +266,8 @@
 }
 
 /* Stylistic purpose */
-.carousel-wrapper {
-}
+
 .carousel {
-	margin: 0 auto;
 }
 img {
 	max-height: 100%;

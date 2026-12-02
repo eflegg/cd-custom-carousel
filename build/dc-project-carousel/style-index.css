@@ -16,7 +16,7 @@
 .carousel-container {
   overflow-x: hidden;
   height: 500px;
-  width: 100vw;
+  width: 100%;
   position: relative;
 }
 
@@ -123,7 +123,9 @@
   position: absolute;
   top: 0;
   left: 10px;
+  left: 0px;
   right: 10px;
+  right: 0px;
   height: 100%;
   background: rgba(247, 238, 218, 0.3);
 }
@@ -152,6 +154,10 @@
 }
 
 /* Show just one 991px wide slide at a time */
+.outer-wrapper {
+  overflow: hidden;
+}
+
 .carousel-wrapper {
   overflow: auto;
   position: relative;
@@ -166,6 +172,9 @@
 .carousel {
   height: 80%;
   width: 100vw;
+  padding-bottom: 60px;
+  position: relative;
+  margin: 0 auto;
 }
 
 .carousel__slides,
@@ -205,11 +214,6 @@
 }
 
 /* Styling nav dots */
-.carousel {
-  padding-bottom: 60px;
-  position: relative;
-}
-
 .carousel__navdots {
   bottom: 0;
   column-gap: 16px;
@@ -245,10 +249,6 @@
 }
 
 /* Stylistic purpose */
-.carousel {
-  margin: 0 auto;
-}
-
 img {
   max-height: 100%;
   max-width: 100%;

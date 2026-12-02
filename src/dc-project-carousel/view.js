@@ -40,6 +40,7 @@ function createNavDots() {
     const dot = document.createElement('button');
     dot.classList.add('dot');
     dot.setAttribute("type", "button");
+    dot.setAttribute("title", "nav-dot");
     dotsContainer.appendChild(dot);
     if (dotsContainer.firstElementChild === dot) {
   dot.setAttribute("aria-disabled", "true");
